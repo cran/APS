@@ -1,0 +1,16 @@
+bd15d36b1739ede54244d41c50eac139 *DESCRIPTION
+d37bb18a397772f87266a811084d2d2b *NAMESPACE
+f51a4780ef6dab389fcbae0e9c8e3cae *R/MaizeBreedingTrial.R
+7505720d77f93cbfc3f71f27f508c956 *R/calculate_phi.R
+83871b709757f06ede2a2ab73d0c3ffc *R/calculate_psi.R
+63ae06479e55ccad578dabbae7b16052 *R/example_prediction_matrix.R
+2e2abfa20067bb423aa7922fc8cf9566 *R/utils.R
+d4e4105e9bab18835854899da4882ed2 *data/example_prediction_matrix.rda
+7057ce4ead72da39a0b9e7432542207b *data/example_prediction_space.rda
+e52148402fd5cdc14b3113dae174b7c4 *data/genotype.rda
+e326bcb9e98817b5c7eb406ea8bda343 *data/phenotype.rda
+af3041d1eabbc2bd1adc372d2e2040a1 *inst/CITATION
+e424d7a695a386d562e30204ae4a6615 *man/MaizeBreedingTrial.Rd
+e745008ca8f4445a7c5c409c9bea5cc7 *man/calculate_phi.Rd
+2ffe9983bbfdd02246387146f897a1f8 *man/calculate_psi.Rd
+a74afde479f4512f6148dfd139f45c5e *man/example_prediction_matrix.Rd
